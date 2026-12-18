@@ -1,0 +1,24 @@
+{
+  "sessionId": "EEFF104926A59A0B",
+  "executable": "darner.exe",
+  "targetBinary": "game_scarlett_master.exe",
+  "platform": "iOS_Metal3_Bridge",
+  "deviceProfile": "iPad Pro M4",
+  "upscalerModule": "amd_fidelityfx_upscaler_xbox.dll",
+  "upscalerQuality": "quality",
+  "multiFrameGeneration": {
+    "enabled": true,
+    "multiplier": "2x",
+    "reflexLowLatencyShim": true,
+    "estimatedOutputFps": 60
+  },
+  "rayTracing": {
+    "module": "XboxBvhBuilder.dll",
+    "bvhEnabled": true,
+    "rtReflections": false
+  },
+  "mods": {
+    "menyooActive": true,
+    "version": "2.4.1-Scarlett"
+  }
+}
