@@ -6,7 +6,7 @@
 #define CS_OPS_STATUS 0
 #define CS_DEBUGGED 0x10000000
 
-extern int csops(pid_t pid, unsigned int ops, void *useraddr, size_t usersize);
+extern "C" int csops(pid_t pid, unsigned int ops, void *useraddr, size_t usersize);
 
 @implementation DarnerBridge
 
