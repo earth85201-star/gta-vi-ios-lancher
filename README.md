@@ -1,1 +1,0 @@
-# gta-vi-ios-lancher
